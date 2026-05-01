@@ -1,0 +1,33 @@
+text,sentiment
+"I love this app",positive
+"This app is amazing",positive
+"Absolutely fantastic",positive
+"Best experience ever",positive
+"Really good service",positive
+"I am very happy",positive
+"Highly recommend this",positive
+"Great job",positive
+"Awesome product",positive
+"I like it a lot",positive
+
+"I hate this app",negative
+"Terrible experience",negative
+"Worst app ever",negative
+"Very bad service",negative
+"I am disappointed",negative
+"Not worth it",negative
+"Awful product",negative
+"I regret using this",negative
+"Poor quality",negative
+"Completely useless",negative
+
+"It is okay",neutral
+"Average experience",neutral
+"Nothing special",neutral
+"Just fine",neutral
+"Neither good nor bad",neutral
+"Works as expected",neutral
+"Not too bad",neutral
+"Could be better",neutral
+"Normal experience",neutral
+"Decent app",neutral
