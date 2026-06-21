@@ -152,6 +152,30 @@ pip install -r requirements.txt
 
 ---
 
+## 📥 Import TweetClaw Exports
+
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw) can collect reviewed
+X/Twitter posts for campaign or brand monitoring. Use the helper script to
+convert a TweetClaw JSON, JSONL, or CSV export into the `text,sentiment` CSV
+format used by this project:
+
+```bash
+python scripts/tweetclaw_to_social_media_csv.py examples/tweetclaw-export.json data/social_media_data.csv
+```
+
+Then train the model again:
+
+```bash
+python src/train_model.py
+```
+
+The converter reads common text fields such as `text`, `tweet_text`,
+`full_text`, `content`, and `message`. It keeps rows that include `positive`,
+`neutral`, or `negative` labels and skips unlabeled rows unless you pass
+`--default-sentiment`.
+
+---
+
 ## ▶️ How to Run the Project
 
 ### 🔹 Step 1: Train the Model

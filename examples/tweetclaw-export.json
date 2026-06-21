@@ -1,0 +1,19 @@
+{
+  "tweets": [
+    {
+      "id": "1900000000000000001",
+      "text": "The new dashboard makes the campaign results easy to explain.",
+      "sentiment": "positive"
+    },
+    {
+      "id": "1900000000000000002",
+      "text": "The launch thread needs a clearer response plan.",
+      "sentiment": "neutral"
+    },
+    {
+      "id": "1900000000000000003",
+      "text": "Customers are frustrated by the repeated support delays.",
+      "sentiment": "negative"
+    }
+  ]
+}
